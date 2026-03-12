@@ -1,0 +1,44 @@
+{
+  "name": "xmarket-cli",
+  "version": "1.0.0",
+  "description": "CLI for the xmarket.app prediction market platform",
+  "type": "module",
+  "bin": {
+    "xmarket": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "xmarket",
+    "prediction-market",
+    "cli",
+    "trading"
+  ],
+  "license": "MIT",
+  "files": [
+    "dist/",
+    "!dist/**/*.test.*"
+  ],
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "conf": "^13.0.1",
+    "inquirer": "^9.3.7",
+    "ora": "^8.1.1"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^22.10.0",
+    "@vitest/coverage-v8": "^4.0.18",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^4.0.18"
+  }
+}
